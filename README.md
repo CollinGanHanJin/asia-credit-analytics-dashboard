@@ -1,4 +1,4 @@
-<img width="2054" height="1342" alt="image" src="https://github.com/user-attachments/assets/e329435a-d2fd-4940-a9da-4d15c8763428" /># Asia USD Credit — Portfolio Analytics & Risk Dashboard
+# Asia USD Credit — Portfolio Analytics & Risk Dashboard
 
 An interactive fixed income analytics dashboard built in Python (Plotly Dash) for a 26-bond Asian USD-denominated credit portfolio, running on live market data from FRED (US Treasury yields and ICE BofA credit spread / total-return indices).
 
